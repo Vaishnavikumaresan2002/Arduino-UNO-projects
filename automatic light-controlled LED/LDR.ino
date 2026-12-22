@@ -15,5 +15,3 @@ ldrValue=map(ldrValue,0,1023,0,255); //Map the values
 analogWrite(ledPin,255-ldrValue); //Output to LED
 delay(1000);
 }
-@Vaishnavikumaresan2002
-Comment
