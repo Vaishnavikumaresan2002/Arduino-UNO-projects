@@ -50,8 +50,11 @@ Digital Pin 6| Blue
 Expected Output
 
 Sequence| Red| Green| Blue| Result
+
 1| HIGH| LOW| LOW| 🔴 Red
+
 2| LOW| HIGH| LOW| 🟢 Green
+
 3| LOW| LOW| HIGH| 🔵 Blue
 
 Each colour remains ON for one second.
