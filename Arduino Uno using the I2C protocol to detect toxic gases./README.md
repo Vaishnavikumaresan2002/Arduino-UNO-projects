@@ -61,16 +61,25 @@ S.No| Gas| Chemical Formula
 📟 Expected Serial Monitor Output
 
 power on!
+
 Firmware Version = [sensor firmware version]
 
 The concentration of NH3 is [value] ppm
+
 The concentration of CO is [value] ppm
+
 The concentration of NO2 is [value] ppm
+
 The concentration of C3H8 is [value] ppm
+
 The concentration of C4H10 is [value] ppm
+
 The concentration of CH4 is [value] ppm
+
 The concentration of H2 is [value] ppm
+
 The concentration of C2H5OH is [value] ppm
+
 ...
 
 Note: Actual readings depend on sensor conditions and calibration.
