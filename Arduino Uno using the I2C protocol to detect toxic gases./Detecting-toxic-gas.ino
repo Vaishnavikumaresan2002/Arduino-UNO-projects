@@ -3,7 +3,7 @@
 
 void setup()
 {
-    Serial.begin(9600);  // start serial for output
+    Serial.begin(115200);  // start serial for output
     Serial.println("power on!");
     gas.begin(0x04);//the default I2C address of the slave is 0x04
     gas.powerOn();
