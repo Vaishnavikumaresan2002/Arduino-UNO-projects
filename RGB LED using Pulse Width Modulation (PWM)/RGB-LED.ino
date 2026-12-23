@@ -1,23 +1,57 @@
-LED.ino
-int redPin = 3;//initializing pin no 3 as redPin
-int greenPin = 5;//initializing pin no 5 as greenPin
-int bluePin = 6;//initializing pin no 6 as bluePin
+int delay_time=5;
+int redPin=3;
+int greenPin=5;
+int bluePin=6;
 void setup() {
-  pinMode(redPin, OUTPUT);
-  pinMode(greenPin, OUTPUT);
-  pinMode(bluePin, OUTPUT);
+  pinMode(redPin,OUTPUT);
+  pinMode(greenPin,OUTPUT);
+  pinMode(bluePin,OUTPUT);
 }
+
 void loop() {
-  digitalWrite(redPin,HIGH);//red color
-  digitalWrite(greenPin,LOW);
-  digitalWrite(bluePin,LOW);
-  delay(1000);
-  digitalWrite(redPin,LOW);
-  digitalWrite(greenPin,HIGH);//green color
-  digitalWrite(bluePin,LOW);
-  delay(1000);
-  digitalWrite(redPin,LOW);
-  digitalWrite(greenPin,LOW);
-  digitalWrite(bluePin,HIGH);//blue color
-  delay(1000);
+  for(int i=0;i<255;i++)
+  {
+    analogWrite(redPin,i);
+    analogWrite(greenPin,0);
+    analogWrite(bluePin,0);
+    delay(delay_time);
+  }
+  for(int i=255;i>0;i--)
+  {
+    analogWrite(redPin,i);
+    analogWrite(greenPin,0);
+    analogWrite(bluePin,0);
+    delay(delay_time);
+  }                     //Fade RED on and off
+  
+  for(int i=0;i<255;i++)
+  {
+    analogWrite(redPin,0);
+    analogWrite(greenPin,i);
+    analogWrite(bluePin,0);
+    delay(delay_time);
+  }
+  for(int i=255;i>0;i--)
+  {
+    analogWrite(redPin,0);
+    analogWrite(greenPin,i);
+    analogWrite(bluePin,0);
+    delay(delay_time);
+  }                     //Fade GREEN on and off
+
+  
+  for(int i=0;i<255;i++)
+  {
+    analogWrite(redPin,0);
+    analogWrite(greenPin,0);
+    analogWrite(bluePin,i);
+    delay(delay_time);
+  }
+  for(int i=255;i>0;i--)
+  {
+    analogWrite(redPin,0);
+    analogWrite(greenPin,0);
+    analogWrite(bluePin,i);
+    delay(delay_time);
+  }                     //Fade BLUE on and off
 }
